@@ -119,3 +119,4 @@ clarinet deploy --network testnet
 - Session-based access control
 - Automatic session expiry
 - Emergency shutdown capability
+
